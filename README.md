@@ -2,7 +2,7 @@ Hi there! 👋 I'm Pratiksha
 
 🎓 IT Engineering Student
 
-I'm an IT Engineering student interested in Data Analytics, Python programming, and technology. I enjoy learning new skills, exploring data, and building practical projects to improve my knowledge.
+I am a final-year IT Engineering student with a strong interest in Data Analytics and Artificial Intelligence & Machine Learning. I am passionate about exploring data, developing analytical skills, and understanding how technology and AI can solve real-world problems. I enjoy learning new technologies, working on practical projects, and continuously improving my technical knowledge. I aspire to build a career in Data Analytics and AI/ML, where I can apply my skills, gain practical experience, and contribute to meaningful projects.
 
 
 ## 💻 Tech Stack
